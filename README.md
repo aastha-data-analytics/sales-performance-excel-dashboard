@@ -1,12 +1,12 @@
 # 📊 Sales Performance Analysis & Dashboard | Microsoft Excel
 
-![Dashboard Preview](images/dashboard.png)
-
 ## 📌 Project Overview
 
 This project focuses on analyzing sales transaction data and building an interactive Excel dashboard to evaluate business performance throughout 2026.
 
 The objective is to transform raw sales data into meaningful business insights by identifying revenue trends, regional performance, product contributions, and sales channel performance.
+
+![Dashboard Preview](images/Dashboard.png)
 
 ## 🎯 Business Questions
 
